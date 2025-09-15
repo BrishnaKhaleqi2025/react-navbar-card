@@ -9,19 +9,19 @@ export default function App() {
       id: 1,
       title: "React Basics",
       text: "Learn about components, props, and state.",
-      imageUrl: "https://via.placeholder.com/200",
+      imageUrl: "https://opensource.fb.com/img/projects/react.jpg",
     },
     {
       id: 2,
       title: "React Router",
       text: "Understand navigation in React apps.",
-      imageUrl: "https://via.placeholder.com/200",
+      imageUrl: "https://opensource.fb.com/img/projects/react.jpg",
     },
     {
       id: 3,
       title: "React Hooks",
       text: "Discover useState, useEffect, and custom hooks.",
-      imageUrl: "https://via.placeholder.com/200",
+      imageUrl: "https://opensource.fb.com/img/projects/react.jpg",
     },
   ];
 
